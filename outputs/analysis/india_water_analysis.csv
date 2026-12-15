@@ -1,0 +1,28 @@
+m49,variablegroup,subgroup,variable,area,year,value,unit,symbol,isaggregate
+356,Water use,Pressure on water resources,Agricultural water withdrawal as % of total renewable water resources,India,2021,36.003977183,%,I,False
+356,Water use,Pressure on water resources,Agricultural water withdrawal as % of total renewable water resources,India,2022,36.003977183,%,I,False
+356,Water use,Pressure on water resources,Agricultural water withdrawal as % of total renewable water resources,India,2023,36.003977183,%,I,False
+356,Water use,Pressure on water resources,SDG 6.4.1. Industrial Water Use Efficiency,India,2021,40.07310941,US$/m3,E,False
+356,Water use,Pressure on water resources,SDG 6.4.1. Industrial Water Use Efficiency,India,2022,41.13097986,US$/m3,E,False
+356,Water use,Pressure on water resources,SDG 6.4.1. Industrial Water Use Efficiency,India,2023,43.432251491,US$/m3,E,False
+356,Water use,Pressure on water resources,SDG 6.4.1. Irrigated Agriculture Water Use Efficiency,India,2021,0.605900512,US$/m3,E,False
+356,Water use,Pressure on water resources,SDG 6.4.1. Irrigated Agriculture Water Use Efficiency,India,2022,0.620879531,US$/m3,E,False
+356,Water use,Pressure on water resources,SDG 6.4.1. Irrigated Agriculture Water Use Efficiency,India,2023,0.645628557,US$/m3,E,False
+356,Water use,Pressure on water resources,SDG 6.4.1. Services Water Use Efficiency,India,2021,25.474696836,US$/m3,E,False
+356,Water use,Pressure on water resources,SDG 6.4.1. Services Water Use Efficiency,India,2022,28.080019541,US$/m3,E,False
+356,Water use,Pressure on water resources,SDG 6.4.1. Services Water Use Efficiency,India,2023,30.542417382,US$/m3,E,False
+356,Water use,Pressure on water resources,SDG 6.4.1. Water Use Efficiency,India,2021,3.317589271,US$/m3,E,False
+356,Water use,Pressure on water resources,SDG 6.4.1. Water Use Efficiency,India,2022,3.546482088,US$/m3,E,False
+356,Water use,Pressure on water resources,SDG 6.4.1. Water Use Efficiency,India,2023,3.801466617,US$/m3,E,False
+356,Water use,Pressure on water resources,SDG 6.4.2. Agricultural Sector Contribution to Water Stress,India,2021,59.550207554,%,E,False
+356,Water use,Pressure on water resources,SDG 6.4.2. Agricultural Sector Contribution to Water Stress,India,2022,59.550207554,%,E,False
+356,Water use,Pressure on water resources,SDG 6.4.2. Agricultural Sector Contribution to Water Stress,India,2023,59.550207554,%,E,False
+356,Water use,Pressure on water resources,SDG 6.4.2. Industrial Sector Contribution to Water Stress,India,2021,1.471444082,%,E,False
+356,Water use,Pressure on water resources,SDG 6.4.2. Industrial Sector Contribution to Water Stress,India,2022,1.471444082,%,E,False
+356,Water use,Pressure on water resources,SDG 6.4.2. Industrial Sector Contribution to Water Stress,India,2023,1.471444082,%,E,False
+356,Water use,Pressure on water resources,SDG 6.4.2. Municipal Sector Contribution to Water Stress,India,2021,4.847109917,%,E,False
+356,Water use,Pressure on water resources,SDG 6.4.2. Municipal Sector Contribution to Water Stress,India,2022,4.847109917,%,E,False
+356,Water use,Pressure on water resources,SDG 6.4.2. Municipal Sector Contribution to Water Stress,India,2023,4.847109917,%,E,False
+356,Water use,Pressure on water resources,SDG 6.4.2. Water Stress,India,2021,65.868761553,%,E,False
+356,Water use,Pressure on water resources,SDG 6.4.2. Water Stress,India,2022,65.868761553,%,E,False
+356,Water use,Pressure on water resources,SDG 6.4.2. Water Stress,India,2023,65.868761553,%,E,False

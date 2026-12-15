@@ -1,0 +1,4 @@
+scenario,transport,renewable_energy,electricity_kwh_month,water_l_day,meat_meals_week,waste_kg_week
+Low Impact,bike,renewable,120,90,2,2
+Moderate,public,mixed,200,140,5,4
+High Impact,car,nonrenewable,350,220,10,7

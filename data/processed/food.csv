@@ -1,0 +1,39 @@
+food_product,year,ghg_emissions_per_kg,freshwater_withdrawals_per_kg
+Apples,2010,0.43,180.1
+Bananas,2010,0.86,114.5
+Barley,2010,1.18,17.1
+Beef (beef herd),2010,99.48,1451.2
+Beef (dairy herd),2010,33.3,2714.3
+Beet Sugar,2010,1.81,217.7
+Berries & Grapes,2010,1.53,419.6
+Brassicas,2010,0.51,119.4
+Cane Sugar,2010,3.2,620.1
+Cassava,2010,1.32,0.0
+Cheese,2010,23.88,5605.2
+Citrus Fruit,2010,0.39,82.7
+Coffee,2010,28.53,25.9
+Dark Chocolate,2010,46.65,540.6
+Eggs,2010,4.67,577.7
+Fish (farmed),2010,13.63,3691.3
+Groundnuts,2010,3.23,1852.3
+Lamb & Mutton,2010,39.72,1802.8
+Maize,2010,1.7,215.7
+Milk,2010,3.15,628.2
+Nuts,2010,0.43,4133.8
+Oatmeal,2010,2.48,482.4
+Onions & Leeks,2010,0.5,14.3
+Other Fruit,2010,1.05,153.5
+Other Pulses,2010,1.79,435.7
+Other Vegetables,2010,0.53,102.5
+Peas,2010,0.98,396.6
+Pig Meat,2010,12.31,1795.8
+Potatoes,2010,0.46,59.1
+Poultry Meat,2010,9.87,660.0
+Prawns (farmed),2010,26.87,3515.4
+Rice,2010,4.45,2248.4
+Root Vegetables,2010,0.43,28.4
+Soy milk,2010,0.98,27.8
+Tofu,2010,3.16,148.6
+Tomatoes,2010,2.09,369.8
+Wheat & Rye,2010,1.57,647.5
+Wine,2010,1.79,78.9
