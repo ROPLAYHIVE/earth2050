@@ -1,3 +1,5 @@
+# earth2050
+so here i tried to make a simulation model used for predicting the future by implementing the ripple effect on a indiviual decision
 # Earth 2050: The Ripple Effect
 
 First development milestone: a Python MVP based on the PBL synopsis.
